@@ -10,3 +10,6 @@ out/
 
 .DS_Store
 npm-debug.log*
+
+# Next.js가 자동 생성
+next-env.d.ts
