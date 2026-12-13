@@ -9,3 +9,19 @@ html {
 html.dark {
   color-scheme: dark;
 }
+
+/* 크림색 → 연한 살구색의 따뜻한 그라데이션 (스크롤해도 고정) */
+body {
+  background-color: #fff8f0;
+  background-image:
+    radial-gradient(120% 60% at 50% 0%, #fffaf3 0%, rgba(255, 250, 243, 0) 70%),
+    linear-gradient(180deg, #fff8f0 0%, #ffeede 55%, #ffe2cc 100%);
+  background-attachment: fixed;
+}
+
+html.dark body {
+  background-color: #1a1512;
+  background-image:
+    radial-gradient(120% 60% at 50% 0%, #2a201b 0%, rgba(42, 32, 27, 0) 70%),
+    linear-gradient(180deg, #1a1512 0%, #1f1814 55%, #261b15 100%);
+}

@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+// Pretendard: 한글 둥근 산세리프 (SIL OFL). 쓰인 글자 범위의 파일만 받는 dynamic subset 사용
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 import { profile } from "@/data/profile";
 
@@ -11,8 +13,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
-    { media: "(prefers-color-scheme: dark)", color: "#0f172a" },
+    { media: "(prefers-color-scheme: light)", color: "#fff8f0" },
+    { media: "(prefers-color-scheme: dark)", color: "#1a1512" },
   ],
 };
 
@@ -35,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased transition-colors dark:bg-slate-900 dark:text-slate-100">
+      <body className="min-h-dvh font-sans text-stone-800 antialiased dark:text-stone-100">
         {children}
       </body>
     </html>

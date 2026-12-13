@@ -10,7 +10,7 @@ export default function LinkCard({ link }: Props) {
       href={link.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex min-h-12 w-full items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 font-medium shadow-sm transition hover:-translate-y-0.5 hover:border-emerald-500 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-slate-700 dark:bg-slate-800 dark:hover:border-emerald-500"
+      className="flex min-h-14 w-full items-center justify-center rounded-2xl border border-white/70 bg-white/45 px-6 py-4 text-[0.9375rem] font-semibold tracking-tight text-stone-800 shadow-[0_8px_24px_-14px_rgba(154,52,18,0.35)] backdrop-blur-xl transition duration-300 ease-out hover:-translate-y-px hover:bg-white/65 hover:shadow-[0_12px_28px_-14px_rgba(154,52,18,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 active:translate-y-0 dark:border-white/10 dark:bg-white/[0.06] dark:text-stone-100 dark:shadow-[0_8px_24px_-14px_rgba(0,0,0,0.7)] dark:hover:bg-white/[0.1]"
     >
       {link.title}
     </a>
